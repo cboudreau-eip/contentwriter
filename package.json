@@ -1,0 +1,19 @@
+{
+  "name": "contentwriter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Faithful port of the RankPilot article writer — baseline for iterative improvement.",
+  "scripts": {
+    "generate": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

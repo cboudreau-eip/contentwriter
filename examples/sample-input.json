@@ -1,0 +1,134 @@
+{
+  "outline": {
+    "title": "How to Choose a Medicare Supplement Plan in 2026",
+    "keyword": "medicare supplement plan",
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Introduction",
+        "type": "h2",
+        "points": [
+          "What Medicare Supplement (Medigap) plans are",
+          "Why choosing the right plan matters for out-of-pocket costs",
+          "What this guide will cover"
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": "Understanding Medigap Plan Types",
+        "type": "h2",
+        "points": [
+          "The standardized lettered plans (A, B, C, D, F, G, K, L, M, N)",
+          "How plans differ in coverage and cost",
+          "Which plans are still available to new enrollees"
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": "Comparing Top Plans Side by Side",
+        "type": "h2",
+        "points": [
+          "Plan G vs Plan N: the most popular choices",
+          "Coverage trade-offs and monthly premium ranges"
+        ],
+        "aiInstructions": "Include an HTML comparison table comparing Plan G and Plan N across at least 4 features (e.g., Part B deductible, copays, premium range, foreign travel emergency)."
+      },
+      {
+        "id": "s4",
+        "heading": "Key Factors When Choosing a Plan",
+        "type": "h2",
+        "points": [
+          "Your health and expected medical use",
+          "Your budget for premiums vs. out-of-pocket costs",
+          "Whether you travel internationally"
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": "Pro Tip: Lock In Coverage During Your Open Enrollment Window",
+        "type": "h2",
+        "points": [
+          "The 6-month Medigap Open Enrollment Period starts when you turn 65 and enroll in Part B",
+          "Guaranteed-issue rights mean no medical underwriting during this window"
+        ],
+        "templateType": "pro-tip"
+      },
+      {
+        "id": "s6",
+        "heading": "Frequently Asked Questions",
+        "type": "h2",
+        "points": [
+          "Common questions about Medigap eligibility, switching plans, and pricing"
+        ],
+        "subSections": [
+          {
+            "id": "s6a",
+            "heading": "Can I switch Medigap plans after my open enrollment window?",
+            "type": "h3",
+            "points": ["Yes, but you may face medical underwriting"]
+          },
+          {
+            "id": "s6b",
+            "heading": "Does Medigap cover prescription drugs?",
+            "type": "h3",
+            "points": ["No — you'll need a separate Part D plan"]
+          },
+          {
+            "id": "s6c",
+            "heading": "How much do Medigap plans cost?",
+            "type": "h3",
+            "points": ["Premiums vary by plan letter, location, age, and insurer"]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": "Summary",
+        "type": "h2",
+        "points": [
+          "Match the plan to your health, budget, and travel patterns",
+          "Use your open enrollment window to lock in guaranteed-issue rights"
+        ],
+        "templateType": "summary"
+      }
+    ]
+  },
+  "targetWordCount": 1500,
+  "tone": "professional and informative",
+  "outputFormat": "html",
+  "autoLinkCount": 3,
+  "minInternalLinks": 0,
+  "secondaryKeywords": ["Medigap", "Plan G", "Plan N", "Part B deductible", "Medicare Open Enrollment"],
+  "brandVoice": {
+    "name": "Trusted Advisor",
+    "toneTraits": "PRIMARY:Professional,Clear|SUPPORTING:Empathetic,Reassuring",
+    "perspective": "second",
+    "sentenceStyle": "mixed",
+    "avoidList": "PRESETS:jargon,fear,exaggerated,cliches"
+  },
+  "icp": {
+    "name": "Pre-Medicare Researcher",
+    "description": "Adults aged 62-64 actively researching Medicare options before turning 65",
+    "demographics": {
+      "ageRange": "62-64",
+      "location": "United States",
+      "education": "High school to college graduate"
+    },
+    "painPoints": [
+      "Overwhelmed by the number of Medicare plan options",
+      "Worried about unexpected out-of-pocket costs",
+      "Confused about enrollment deadlines and penalties"
+    ],
+    "goals": [
+      "Find a plan that fits both their budget and their expected medical needs",
+      "Avoid late-enrollment penalties",
+      "Understand what each plan actually covers"
+    ],
+    "objections": [
+      "Plans seem expensive — is the premium worth it?",
+      "How do I know I'm picking the right plan?",
+      "What if my health changes later?"
+    ]
+  },
+  "bannedPhrases": ["More than 33 million Americans", "navigate the complexities"]
+}
