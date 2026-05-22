@@ -5,6 +5,10 @@
   "type": "module",
   "description": "Faithful port of the RankPilot article writer — baseline for iterative improvement.",
   "scripts": {
+    "dev": "concurrently \"tsx server/index.ts\" \"vite\"",
+    "dev:server": "tsx server/index.ts",
+    "dev:client": "vite",
+    "build": "vite build",
     "cli": "tsx src/cli.ts",
     "research": "tsx src/cli.ts research",
     "outline": "tsx src/cli.ts outline",
@@ -13,11 +17,23 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.32.1"
+    "@anthropic-ai/sdk": "^0.32.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^22.10.0",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@vercel/node": "^5.8.4",
+    "@vitejs/plugin-react": "^6.0.2",
+    "concurrently": "^9.2.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
     "tsx": "^4.19.2",
-    "typescript": "^5.7.2"
+    "typescript": "^5.7.2",
+    "vite": "^8.0.14"
   }
 }

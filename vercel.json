@@ -1,0 +1,12 @@
+{
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist/client",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" }
+  ],
+  "functions": {
+    "api/outline.ts": { "maxDuration": 120 },
+    "api/generate.ts": { "maxDuration": 120 },
+    "api/research.ts": { "maxDuration": 120 }
+  }
+}
