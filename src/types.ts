@@ -3,6 +3,8 @@ export interface OutlineSection {
   heading: string;
   type: "h2" | "h3";
   points?: string[];
+  /** Per-section word count target. Production RankPilot field. */
+  wordCount?: number;
   subSections?: OutlineSection[];
   aiInstructions?: string;
   backgroundColor?: string;
@@ -13,6 +15,89 @@ export interface Outline {
   title: string;
   keyword?: string;
   sections: OutlineSection[];
+}
+
+// ────────────────────────────────────────────────────────────────────────────
+// Research (ported from server/routers.ts:744-939 + shared/research-types.ts)
+// ────────────────────────────────────────────────────────────────────────────
+
+export interface ResearchStatistic {
+  fact: string;
+  value: string;
+  source: string;
+  sourceUrl: string;
+  year: string;
+}
+
+export interface ResearchSource {
+  name: string;
+  url: string;
+  type: string;
+  description: string;
+}
+
+export interface ResearchExpert {
+  name: string;
+  credentials: string;
+  organization: string;
+  notableQuote: string;
+}
+
+export interface ResearchQuestion {
+  question: string;
+  searchVolume: string;
+  intent: string;
+}
+
+export interface ResearchAngle {
+  angle: string;
+  description: string;
+  differentiator: string;
+}
+
+export interface ResearchFindings {
+  topic: string;
+  researchedAt: string;
+  statistics: ResearchStatistic[];
+  authoritativeSources: ResearchSource[];
+  experts: ResearchExpert[];
+  commonQuestions: ResearchQuestion[];
+  competitorAngles: ResearchAngle[];
+  keyTakeaways: string[];
+}
+
+export interface ResearchInput {
+  topic: string;
+  keyword?: string;
+  niche?: string;
+  referenceDoc?: ReferenceDoc;
+  model?: string;
+}
+
+// ────────────────────────────────────────────────────────────────────────────
+// Outline generation (ported from server/routers.ts:1006-1336)
+// ────────────────────────────────────────────────────────────────────────────
+
+export interface OutlineGenerateInput {
+  keyword: string;
+  contentType?: string;
+  tone?: string;
+  targetWordCount?: number;
+  numSections?: number;
+  numFaqs?: number;
+  additionalInstructions?: string;
+  targetLocation?: string;
+  targetAudience?: string;
+  outputFormat?: "html" | "plaintext";
+  manualLinks?: ManualLink[];
+  sitePageUrls?: string[];
+  autoLinkCount?: number;
+  secondaryKeywords?: string[];
+  brandVoice?: BrandVoice;
+  icp?: ICP;
+  research?: ResearchFindings;
+  referenceDoc?: ReferenceDoc;
+  model?: string;
 }
 
 export interface ManualLink {

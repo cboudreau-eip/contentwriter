@@ -5,7 +5,11 @@
   "type": "module",
   "description": "Faithful port of the RankPilot article writer — baseline for iterative improvement.",
   "scripts": {
-    "generate": "tsx src/cli.ts",
+    "cli": "tsx src/cli.ts",
+    "research": "tsx src/cli.ts research",
+    "outline": "tsx src/cli.ts outline",
+    "generate": "tsx src/cli.ts generate",
+    "pipeline": "tsx src/cli.ts pipeline",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

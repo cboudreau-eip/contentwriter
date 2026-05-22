@@ -17,6 +17,9 @@ function outlineToText(sections: OutlineSection[]): string {
   return sections
     .map((section) => {
       let text = `## ${section.heading}\n`;
+      if (typeof section.wordCount === "number" && section.wordCount > 0) {
+        text += `[TARGET LENGTH: ~${section.wordCount} words for this section]\n`;
+      }
       if (section.points) {
         text += section.points.map((p) => `- ${p}`).join("\n") + "\n";
       }
@@ -36,6 +39,9 @@ function outlineToText(sections: OutlineSection[]): string {
       if (section.subSections) {
         for (const sub of section.subSections) {
           text += `### ${sub.heading}\n`;
+          if (typeof sub.wordCount === "number" && sub.wordCount > 0) {
+            text += `[TARGET LENGTH: ~${sub.wordCount} words for this sub-section]\n`;
+          }
           if (sub.points) {
             text += sub.points.map((p) => `- ${p}`).join("\n") + "\n";
           }
@@ -409,6 +415,7 @@ ${formatInstructions}
 - Include bullet points and numbered lists where appropriate
 - CRITICAL: Follow the PARAGRAPH & SENTENCE STRUCTURE RULES from the Brand Voice section exactly. Do NOT write wall-of-text paragraphs.
 - FAQ ANSWER RULES (CRITICAL): When writing FAQ sections, each answer MUST be 2-4 sentences maximum (40-80 words). Lead directly with the answer — no preamble, no "Short Answer:" prefix, no "Great question" openers. Give one supporting detail if needed, then stop. FAQ answers must be scannable and conversational, NOT essay-length explanations.
+- PER-SECTION WORD COUNT TARGETS: Some sections include a [TARGET LENGTH: ~N words for this section] directive. You MUST size your writing to land within +/-15% of that target for each section. The per-section targets sum to (approximately) the overall ${targetWordCount}-word goal — respecting them is how you hit the total. Do NOT let any one section grossly exceed its budget; trim or split if needed.
 - PER-SECTION AI INSTRUCTIONS: Some sections in the outline may include [AI INSTRUCTIONS FOR THIS SECTION: ...] or [AI INSTRUCTIONS FOR THIS SUB-SECTION: ...] directives. You MUST follow these instructions precisely when writing that specific section. These may request specific content formats (tables, charts, bullet lists), specific focus areas, examples, statistics, or other structural requirements. Treat them as mandatory requirements for that section.
 - TEMPLATE SECTIONS: Some sections may include a [TEMPLATE TYPE: ...] directive. For ALL template sections, you MUST output the <h2> heading as normal. Do NOT add any special formatting, icons, borders, or wrapper divs — styled containers are added automatically in post-processing.
   * [TEMPLATE TYPE: pro-tip] or [TEMPLATE TYPE: summary]: Write ONLY clean body content (1-3 concise paragraphs) after the heading.

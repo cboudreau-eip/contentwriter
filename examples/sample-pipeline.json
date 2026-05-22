@@ -1,0 +1,50 @@
+{
+  "keyword": "medicare supplement plan",
+  "contentType": "blog post",
+  "tone": "professional and informative",
+  "targetWordCount": 2000,
+  "numSections": 7,
+  "numFaqs": 4,
+  "outputFormat": "html",
+  "targetLocation": "United States",
+  "autoLinkCount": 3,
+
+  "runResearch": false,
+
+  "secondaryKeywords": ["Medigap", "Plan G", "Plan N", "Part B deductible", "Medicare Open Enrollment"],
+
+  "brandVoice": {
+    "name": "Trusted Advisor",
+    "toneTraits": "PRIMARY:Professional,Clear|SUPPORTING:Empathetic,Reassuring",
+    "perspective": "second",
+    "sentenceStyle": "mixed",
+    "avoidList": "PRESETS:jargon,fear,exaggerated,cliches"
+  },
+
+  "icp": {
+    "name": "Pre-Medicare Researcher",
+    "description": "Adults aged 62-64 actively researching Medicare options before turning 65",
+    "demographics": {
+      "ageRange": "62-64",
+      "location": "United States",
+      "education": "High school to college graduate"
+    },
+    "painPoints": [
+      "Overwhelmed by the number of Medicare plan options",
+      "Worried about unexpected out-of-pocket costs",
+      "Confused about enrollment deadlines and penalties"
+    ],
+    "goals": [
+      "Find a plan that fits both their budget and their expected medical needs",
+      "Avoid late-enrollment penalties",
+      "Understand what each plan actually covers"
+    ],
+    "objections": [
+      "Plans seem expensive — is the premium worth it?",
+      "How do I know I'm picking the right plan?",
+      "What if my health changes later?"
+    ]
+  },
+
+  "bannedPhrases": ["More than 33 million Americans", "navigate the complexities"]
+}
